@@ -26,8 +26,8 @@ A Python tool for comparing, managing, and translating internationalization (i18
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/yourusername/compare_arb.git
-cd compare_arb
+git clone https://github.com/TheHypnoo/compare_arb.git
+cd CompareARB
 ```
 
 2. Install required dependencies:
