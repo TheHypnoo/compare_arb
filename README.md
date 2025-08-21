@@ -26,7 +26,7 @@ A Python tool for comparing, managing, and translating internationalization (i18
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/TheHypnoo/compare_arb.git
+git clone https://github.com/TheHypnoo/compareARB.git
 cd CompareARB
 ```
 
